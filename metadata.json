@@ -1,0 +1,6 @@
+{
+  "name": "Multichannel Reporting — Vodafone Egypt",
+  "description": "AI-powered omnichannel intelligence and executive reporting platform by Vodafone Egypt CX & Strategic Programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
